@@ -10,19 +10,19 @@ setting from a Mac over Wi-Fi. It uses only tools that ship with macOS.
 Switch the printer on, then find its name:
 
 ```sh
-./ptouch-auto-power-off -l
+./ptouch-auto-power-off.sh -l
 ```
 
 Turn auto power off off:
 
 ```sh
-./ptouch-auto-power-off BRW0123456789AB.local off
+./ptouch-auto-power-off.sh BRW0123456789AB.local off
 ```
 
 Or set a time, in multiples of 10 minutes:
 
 ```sh
-./ptouch-auto-power-off BRW0123456789AB.local 240
+./ptouch-auto-power-off.sh BRW0123456789AB.local 240
 ```
 
 This sets the timer for the AC adapter. The battery has its own timer: add

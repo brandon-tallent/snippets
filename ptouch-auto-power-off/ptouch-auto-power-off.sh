@@ -24,8 +24,8 @@ SERIES_PTOUCH=30
 
 usage() {
     cat <<'EOF'
-Usage: ptouch-auto-power-off [-b] [-f] [-n] HOST off|MINUTES
-       ptouch-auto-power-off -l
+Usage: ptouch-auto-power-off.sh [-b] [-f] [-n] HOST off|MINUTES
+       ptouch-auto-power-off.sh -l
 
   HOST      printer name or IP address, such as BRW0123456789AB.local
   off       never power off automatically
@@ -40,7 +40,7 @@ EOF
 }
 
 die() {
-    echo "ptouch-auto-power-off: $*" >&2
+    echo "ptouch-auto-power-off.sh: $*" >&2
     exit 1
 }
 
