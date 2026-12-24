@@ -28,17 +28,6 @@ Or set a time, in multiples of 10 minutes:
 This sets the timer for the AC adapter. The battery has its own timer: add
 `-b` to set that one. Add `-n` to see the bytes without sending them.
 
-## Status
-
-Tried on one printer, a PT-P750W with firmware 1.17. It accepts the command,
-but it does not report the setting back over Wi-Fi, so the script cannot
-confirm the change. A test that the printer stays on past its longest timer
-is still running.
-
-Other P-touch models with Wi-Fi may use the same command. The script checks
-over SNMP that the printer is in the P-touch (PT) series, because QL label
-printers use a different format.
-
 ## Command format
 
 | Bytes | Meaning |
